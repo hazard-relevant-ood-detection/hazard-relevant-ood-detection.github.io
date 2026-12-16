@@ -41,7 +41,8 @@
   <meta name="citation_author" content="Ozaki, Ryota">
   <meta name="citation_author" content="Kousik, Shreyas">
   <meta name="citation_publication_date" content="2026">
-  <!-- TODO: After the arXiv release, add citation_arxiv_id and citation_pdf_url -->
+  <meta name="citation_arxiv_id" content="2612.24829">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.24829">
 
   <!-- Additional SEO -->
   <meta name="theme-color" content="#2563eb">
@@ -120,6 +121,7 @@
     ],
     "datePublished": "2026",
     "url": "https://hazard-relevant-ood-detection.github.io/",
+    "sameAs": "https://arxiv.org/abs/2612.24829",
     "image": "https://hazard-relevant-ood-detection.github.io/static/images/social_preview.jpg",
     "keywords": ["out-of-distribution detection", "robot safety", "safety monitoring", "vision-language model", "conformal prediction", "k-nearest neighbors"],
     "abstract": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical safety, thereby triggering unnecessary interventions. We propose a framework for preferentially detecting hazard-relevant OOD by using a vision-language model (VLM) to identify task-specific hazards and select the small subsets of observation variables needed to monitor them. For each identified hazard, the framework constructs a k-nearest-neighbor OOD detector from safe expert trajectories in the selected observation subspace and calibrates its threshold using conformal prediction. The VLM is used only offline, which avoids online inference latency, while the data-calibrated thresholds come with a statistical guarantee that limits false alarms when the robot operates as in the expert data. We evaluate the framework on simulated bulldozer bulk-pushing, excavator loading, and wheel loader load-carrying tasks. The proposed detectors preferentially detected OOD associated with physical hazards while reducing alarms on OOD confined to hazard-irrelevant variables.",
@@ -206,13 +208,12 @@
                     </a>
                   </span>
 
-                  <!-- TODO: After the arXiv release, restore href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank", remove aria-disabled, and drop "(coming soon)" -->
                   <span class="link-block">
-                    <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true">
+                    <a href="https://arxiv.org/abs/2612.24829" target="_blank" class="external-link button is-normal is-rounded is-dark">
                       <span class="icon">
                         <i class="ai ai-arxiv"></i>
                       </span>
-                      <span>arXiv (coming soon)</span>
+                      <span>arXiv</span>
                     </a>
                   </span>
                 </div>
@@ -1662,13 +1663,14 @@ The environment action is a four-element vector, and each element is clipped to 
             <span class="copy-text">Copy</span>
           </button>
         </div>
-        <!-- TODO: After the arXiv release, replace this entry with the arXiv citation -->
         <pre id="bibtex-code"><code>@misc{ozaki2026hrod,
-  title  = {{HROD}: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection},
-  author = {Ozaki, Ryota and Kousik, Shreyas},
-  year   = {2026},
-  note   = {Preprint},
-  url    = {https://hazard-relevant-ood-detection.github.io/}
+  title         = {{HROD}: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection},
+  author        = {Ozaki, Ryota and Kousik, Shreyas},
+  year          = {2026},
+  eprint        = {2612.24829},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.24829}
 }</code></pre>
       </div>
     </section>
